@@ -1,0 +1,43 @@
+---
+title: "MovieLens Recommendation System"
+author: "Rayhan Kabir Dodi"
+date: "`r Sys.Date()`"
+output: pdf_document
+---
+
+# Introduction
+
+This project analyzes the MovieLens dataset and develops a recommendation model to predict movie ratings.
+
+# Methods and Analysis
+
+## Data Preparation
+
+```{r}
+library(tidyverse)
+library(caret)
+library(recommenderlab)
+```
+
+## Exploratory Data Analysis
+
+```{r}
+summary(edx)
+```
+
+## Modeling
+
+```{r}
+# Example model
+mu <- mean(train_set$rating)
+```
+
+# Results
+
+```{r}
+RMSE(final_holdout_test$rating, predicted_ratings)
+```
+
+# Conclusion
+
+The project demonstrates a movie recommendation system using the MovieLens dataset.
